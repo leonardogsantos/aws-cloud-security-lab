@@ -19,4 +19,4 @@ Em desenvolvimento — previsão de conclusão: 08/2026
 AWS (IAM, VPC, EC2, S3, CloudTrail, CloudWatch)
 
 ## Autor
-Leonardo Garcia Santos — [LinkedIn](www.linkedin.com/in/leonardo-garcia-santos-a81a5a1b4)
+Leonardo Garcia Santos — [LinkedIn] www.linkedin.com/in/leonardo-garcia-santos-a81a5a1b4
